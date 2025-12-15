@@ -1,13 +1,42 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+:root {
+    --clr-purple:#c03cf0;
+    --clr-purple-light:#da97f2;
 }
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.btn-purple{
+    background-color: var(--clr-purple);
+    color: azure;
+    font-weight: 600;
+    border-radius: 5px;
+    padding-inline: 30px;
+    padding-block: 10px;
+    font-size: 20px;
+}
+.border-purple{
+    border: 3px solid var(--clr-purple);
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgb(193, 141, 193);
+}
+.cursor-pointer{
+    cursor: pointer;
+}
+.link{
+    text-decoration: none !important;
+    color: rgb(207, 65, 232) !important;
+}
+.sidebar{
+    background-color: rgb(250, 209, 250);
+    width: 15%;
+    padding: 10px;
+    height: 90vh;
+}
+.nav-item{
+    font-size: 20px;
+    font-weight: 600;
+    border-bottom: 2px solid var(--clr-purple);
+    color: rgb(39, 37, 37);
+    padding-block: 20px;
+    padding-left: 20px;
+}
+.bg-purple-light{
+    background-color: var(--clr-purple-light);
 }
